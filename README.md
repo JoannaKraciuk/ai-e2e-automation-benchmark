@@ -104,3 +104,10 @@ The 65 included runs across all stages consumed 220 model calls and 2,013,082 ru
 One form, one browser, a shared recording and small samples limit generalization. Host load, network timing and provider state were uncontrolled. Two negative step durations in the runner data make fine-grained timing unreliable. The study does not establish long-term flakiness, Excel persistence coverage or general defect detection rates.
 
 **Recommendation.** Use A for frequent regression and precise wording checks. Consider B for workflows where equivalent labels are acceptable and live inference is affordable. Consider C for repeated AI flows when replay hits are common. Monitor misses and retain explicit checks for critical values.
+
+## Credits & Acknowledgements
+
+[Joanna Kraciuk](https://github.com/JoannaKraciuk) authored this project and conducted the comparative study.
+
+- The [e2e team and contributors](https://github.com/e2e-inc/e2e) developed the framework used to run all three test approaches and the [e2e MCP server](https://github.com/e2e-inc/e2e/blob/main/plugins/e2e/README.md) used during test development.
+- [OpenAI](https://github.com/openai) developed [Codex](https://github.com/openai/codex), which assisted with writing the tests.

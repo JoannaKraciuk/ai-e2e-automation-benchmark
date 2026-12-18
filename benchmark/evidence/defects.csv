@@ -1,0 +1,13 @@
+case,variant,verdict,status,failedStep,cliMs,replay,calls,tokens,cost,browser
+base,A,Control OK,PASS,N/A,9543,N/A,0,0,N/A,chromium 159.0.8154.6
+base,C,Control OK,PASS,N/A,12883,self-finalized,1,4623,N/A,chromium 159.0.8154.6
+BUG-01,A,Detected,FAIL,expect.toBeVisible,13637,N/A,0,0,N/A,chromium 159.0.8154.6
+BUG-01,C,Detected,FAIL,agent.assert,12159,self-finalized,1,4508,N/A,chromium 159.0.8154.6
+BUG-02,A,Detected,FAIL,expect.toHaveValue,13197,N/A,0,0,N/A,chromium 159.0.8154.6
+BUG-02,C,Detected,FAIL,agent.assert,13302,self-finalized,1,4687,N/A,chromium 159.0.8154.6
+BUG-03,A,Detected,FAIL,expect.toHaveValue,16749,N/A,0,0,N/A,chromium 159.0.8154.6
+BUG-03,C,Detected,FAIL,agent.assert,12514,self-finalized,1,4583,N/A,chromium 159.0.8154.6
+BUG-04,A,Detected,FAIL,expect.toHaveValue,15946,N/A,0,0,N/A,chromium 159.0.8154.6
+BUG-04,C,Detected,FAIL,agent.assert,17087,self-finalized,1,4586,N/A,chromium 159.0.8154.6
+BUG-05,A,Detected,FAIL,expect.toHaveValue,15970,N/A,0,0,N/A,chromium 159.0.8154.6
+BUG-05,C,Detected,FAIL,agent.assert,16911,self-finalized,1,4586,N/A,chromium 159.0.8154.6

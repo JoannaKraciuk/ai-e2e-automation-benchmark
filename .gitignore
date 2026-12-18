@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local IDE settings
+.idea/
+.vscode/
+
+# Logs and local runtime files
+logs/
+*.log
+
+# Secrets and local config
+.env
+.env.*
+cv_profile.yml
+cv.txt
+cv.md
+node_modules/
+
+# Local agent tooling, auth and runtime artifacts
+!.env.example
+.agents/
+.claude/
+.codex/
+.aws/
+.mcp.json
+/CLAUDE.md
+/AGENTS.md
+.streamlit/secrets.toml
+oauth.json
+*.pem
+*.key
+.e2e/
+test-results/
+playwright-report/
+*.har
+*.trace
+*.webm
+
+# Only reviewed demo inputs belong in the repository
+/data/*
+!/data/.gitkeep
+!/data/README.md
+!/data/sample_cv_profile.yml
+*.xlsx
+*.xlsm
+
+# Private archives and duplicate generated exports
+/benchmark/**/runs/
+/benchmark/**/.work/
+/benchmark/**/*.html
+/benchmark/**/*.pdf
+/benchmark/**/report.md
+/benchmark/**/results.csv
+/benchmark/**/results.json
+
+# Local publication bundles
+/dist/

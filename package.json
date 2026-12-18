@@ -1,0 +1,17 @@
+{
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@ai-sdk/openai": "^4.0.140",
+    "@e2e-dev/core": "^0.26.1",
+    "@e2e-dev/html-reporter": "^0.0.4",
+    "@e2e-dev/web": "^0.17.2",
+    "ai": "^7.1.14",
+    "e2e": "^0.26.1"
+  },
+  "scripts": {
+    "test:e2e": "e2e run",
+    "report:e2e": "node -e \"console.log(require('node:url').pathToFileURL('.e2e/report.html').href)\"",
+    "test:deterministic": "e2e run tests/example.e2e.ts tests/job-offer-form.e2e.ts --workers 1 --retries 0"
+  }
+}
